@@ -171,8 +171,7 @@ Current development status:
 
 - Layer-1 Core: Under Development
 - Testnet: Active Testing and Validation
-- EVM Compatibility: Under Development and Validation
-- IBC Interoperability: Development and Integration
+- AVM Compatibility: Under Development and Validation
 - Mainnet: Planned
 
 ADUBA follows a progressive development approach, prioritizing network stability, security, and interoperability before mainnet deployment.
@@ -208,7 +207,7 @@ Our security-first approach covers:
 
 - Consensus and network infrastructure.
 - Validators and key management.
-- EVM and smart contracts.
+- AVM and smart contracts.
 - ADF-20 token implementations.
 - Cross-chain bridges and interoperability.
 - Wallet infrastructure and asset management.
