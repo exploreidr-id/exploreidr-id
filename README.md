@@ -11,7 +11,7 @@
 
 ### Founder & Project Lead at ADUBA Chain
 
-I'm building ADUBA Chain, an independent Layer-1 blockchain focused on interoperability, EVM compatibility, and a developer-oriented Web3 ecosystem.
+I'm building ADUBA Chain, an independent Layer-1 blockchain focused on interoperability, AVM compatibility, and a developer-oriented Web3 ecosystem.
 
 My role focuses on project vision, ecosystem strategy, technical direction, and building the team behind ADUBA.
 
