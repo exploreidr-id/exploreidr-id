@@ -154,8 +154,7 @@ Current development priorities include:
 
 - ADUBA Layer-1 core infrastructure
 - Testnet development and validation
-- EVM compatibility
-- IBC interoperability
+- AVM compatibility
 - Developer infrastructure
 - Ecosystem planning and development
 
