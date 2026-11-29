@@ -17,36 +17,6 @@ My role focuses on project vision, ecosystem strategy, technical direction, and 
 
 ---
 
-## 🚀 About ADUBA Chain
-
-ADUBA Chain is an independent Layer-1 blockchain currently under development.
-
-The project aims to combine:
-
-- Cosmos SDK-based blockchain architecture
-- EVM compatibility
-- IBC interoperability
-- Native ADU token
-- ADF-20 application token standard
-- Cross-chain ecosystem development
-
-Our long-term goal is to build an interoperable blockchain ecosystem that supports developers, applications, and decentralized finance.
-
----
-
-## ⚙️ Technology
-
-The ADUBA Chain architecture is built around:
-
-- Cosmos SDK
-- Cosmos EVM
-- CometBFT
-- Ethereum Virtual Machine (EVM)
-- Inter-Blockchain Communication (IBC)
-- Go
-
----
-
 ## 🪙 ADUBA Ecosystem
 
 ### ADU — Native Token
@@ -62,85 +32,101 @@ The ADUBA Chain architecture is built around:
 
 ADU is the native token of ADUBA Chain and serves as the primary digital asset of the network.
 
-Its primary utilities include:
+## ADUBA Native Technology Identity
 
-- Network gas fee payments.
-- Ecosystem utility.
-- Network governance.
-- Supporting the growth and sustainability of the ADUBA ecosystem.
+ADUBA is being designed as an independent Layer-1 blockchain initiative 
+with its own native technology identity, protocol architecture, and 
+ecosystem standards.
 
-| Parameter | Details |
-|---|---|
-| Token Name | ADUBA |
-| Token Symbol | ADU |
-| Token Type | Native Layer-1 Token |
-| Blockchain | ADUBA Chain |
-| EVM Denomination | aadu |
-| Display Denomination | ADU |
-| Decimals | 18 |
-| Maximum Supply Target | 750,000,000 ADU |
+Our objective is to develop a blockchain infrastructure that combines 
+a distinct native identity with a secure, scalable, and interoperable 
+technology foundation.
 
-## ADF-1 & ADF-20 — ADUBA Token Standards
+### Core Technology Architecture
 
-ADUBA is developing two complementary token standards designed to support token creation, asset management, and cross-chain interoperability within the ADUBA ecosystem.
-
-### ADF-1 — ADUBA Token Creator Standard
-
-ADF-1 focuses on the creation, issuance, and management of tokens within the ADUBA ecosystem.
-
-**Core Functions:**
-- **Token Creation:** Provides a standardized framework for creating tokens.
-- **Token Issuance:** Defines mechanisms for issuing and distributing tokens.
-- **Token Management:** Establishes standardized token management functionality and requirements.
-
-### ADF-20 — ADUBA Digital Fungible Token Standard
-
-ADF-20 is designed as a unified fungible asset standard that connects EVM-compatible token interfaces with the native asset infrastructure of the Cosmos SDK.
-
-**Core Development Objectives:**
-- **EVM & Cosmos SDK Integration:** Connects EVM-compatible token interfaces with the Cosmos SDK `x/bank` module.
-- **Balance Synchronization:** Aims to maintain consistent token balances across EVM and Cosmos environments.
-- **Transfer & Allowance:** Supports ERC-20-compatible transfer, approval, and allowance functionality.
-- **IBC/ICS-20 Integration:** Designed to enable interoperable fungible asset transfers across IBC-connected blockchain networks.
-- **Wallet Compatibility:** Aims to support compatibility with EVM and Cosmos wallets, subject to implementation and testing.
-
-### Key Differences
-
-| Feature | ADF-1 | ADF-20 |
+| Component | Proposed Technology | Description |
 |---|---|---|
-| Primary Purpose | Token Creation | Unified Fungible Asset Management |
-| Token Creation | Yes | Not its primary function |
-| Token Issuance | Yes | Supports asset representation and management |
-| Token Management | Yes | Yes, through its unified asset architecture |
-| EVM Integration | Depends on implementation | Core development objective |
-| Cosmos SDK `x/bank` Integration | Depends on implementation | Core development objective |
-| Balance Synchronization | Not its primary function | Core development objective |
-| ERC-20 Compatibility | Not its primary function | Development objective |
-| IBC/ICS-20 Interoperability | Not its primary function | Development objective |
-| Wallet Compatibility | Depends on implementation | EVM and Cosmos wallet compatibility target |
+| Blockchain | ADUBA Chain | Independent Layer-1 blockchain |
+| Native Asset | ADU | Native network asset |
+| Address Encoding | Base32 | Native address representation |
+| Virtual Machine | AVM | ADUBA Virtual Machine |
+| Asset Standards | ADF | ADUBA Digital Framework |
+| Wallet | ADUBA Native Wallet | Native wallet ecosystem |
+| Consensus | Under Research | Consensus mechanism evaluation |
+| Governance | ADUBA Governance | Native network governance |
+| Interoperability | Under Research | Cross-chain communication architecture |
 
-**ADF-1 focuses on creating and issuing tokens, while ADF-20 focuses on connecting and managing fungible assets across EVM and Cosmos environments.**
+### ADUBA Native Address Specification
 
-Together, ADF-1 and ADF-20 are intended to form complementary components of ADUBA's token and asset infrastructure.
+ADUBA proposes a native wallet address format based on Base32 encoding.
 
-*Both standards are subject to technical implementation, integration testing, and security validation.*
+Unlike Ethereum's hexadecimal address representation (0x) 
+and Solana's Base58 encoding, ADUBA aims to establish its own 
+native address identity.
 
-Key capabilities include:
+**Proposed Address Characteristics:**
 
-- Standardized token implementation.
-- Creation and management of ecosystem tokens.
-- Smart contract integration.
-- Support for decentralized applications (dApps).
-- Integration with the broader ADUBA ecosystem.
+- Encoding: Base32
+- Character Set: A–Z and 2–7
+- Letter Case: Uppercase
+- Padding: Not displayed
+- Checksum: Custom checksum mechanism under research
+- Network Identification: Mainnet and Testnet differentiation
+- Address Derivation: Based on the selected public-key cryptographic scheme
 
-**Important Distinction:**
+**Illustrative Address Format:**
 
-- **ADU:** Native token and gas fee token of ADUBA Chain.
-- **ADF-1:** Token creation, issuance, and management standard.
-- **ADF-20:** Unified fungible asset standard designed for EVM and Cosmos SDK integration and IBC interoperability.
-  
-**ADF-1 and ADF-20 are not standalone cryptocurrencies or native tokens.**
----
+    AAAQEAYE AUDAOCAJ
+    BIFQYDIO B4IBCEQT
+    CQKRMFYY DENBWHA5
+    DYPQ
+
+*Note: This is an illustrative representation, not a valid or active 
+ADUBA wallet address. The final specification remains under research.*
+
+### ADUBA Virtual Machine (AVM)
+
+AVM is proposed as the native smart contract execution environment 
+for ADUBA Chain.
+
+Its design will explore:
+
+- Smart contract execution
+- Deterministic transaction processing
+- Gas and resource management
+- Contract state management
+- Execution sandbox and security
+- Developer tools and SDK integration
+
+### ADUBA Digital Framework (ADF)
+
+ADF is proposed as the native digital asset standards framework 
+for the ADUBA ecosystem.
+
+Its objective is to establish consistent rules for digital asset 
+creation, management, transfer, authorization, and interoperability.
+
+### Development Principles
+
+ADUBA development will prioritize:
+
+1. Independent technology architecture.
+2. Security-first protocol engineering.
+3. Transparent and verifiable development.
+4. Native ecosystem compatibility.
+5. Interoperability and extensibility.
+6. Simulation, testing, and technical validation.
+
+### Current Development Status
+
+All technologies described in this section represent proposed 
+architecture and research directions.
+
+They are not yet finalized specifications or verified implementations.
+
+Each component will undergo technical research, architectural design, 
+prototyping, simulation, testing, and security evaluation before 
+production deployment.
 
 ## 🌐 Planned Ecosystem Applications
 
