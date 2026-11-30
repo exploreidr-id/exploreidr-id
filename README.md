@@ -79,7 +79,8 @@ Unlike Ethereum's hexadecimal address representation (0x) and Solana's Base58 en
 
 ## ADUBA Consensus Protocol (ACP)
 
-**ADUBA Consensus Protocol (ACP)** is ADUBA Chain's proposed native consensus protocol, designed around a Tendermint-style Byzantine Fault Tolerant (BFT) consensus mechanism.
+**ADUBA Consensus Protocol (ACP)** is ADUBA Chain's proposed native consensus protocol, Its design is based on the Tendermint Byzantine Fault Tolerant (BFT) consensus mechanism, with the goal of developing ADUBA's own consensus protocol
+specification and implementation.
 
 ACP aims to provide deterministic block finality, validator coordination, and Byzantine fault tolerance through a structured multi-round consensus process.
 
@@ -106,7 +107,8 @@ ACP's proposed consensus architecture includes:
 - Resilience against malicious or faulty validators.
 - Reliable block production and validation.
 
-**Development Status:** ACP is an original ADUBA protocol design based on a Tendermint-style BFT consensus model. Its detailed specifications, implementation, simulation, and formal security verification remain under development.
+**Development Status:** ACP is an original ADUBA protocol design based on a Tendermint-style BFT consensus model. Its design is based on the Tendermint Byzantine Fault Tolerant (BFT) consensus mechanism, with the goal of developing ADUBA's own consensus protocol specification and implementation.
+
 ---
 
 ## ADUBA Virtual Machine (AVM)
