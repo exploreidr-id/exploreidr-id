@@ -268,6 +268,45 @@ For project architecture, technical documentation, development progress, and pro
 
 ---
 
+---
+
+## 📩 Contact & Support ADUBA
+
+ADUBA welcomes collaboration, technical contributions, ecosystem partnerships, and community support.
+
+For inquiries and communication regarding ADUBA, feel free to reach out:
+
+| Purpose | Contact |
+|---|---|
+| General Inquiries | ADUBA Email |
+| Technical Collaboration | ADUBA Email |
+| Partnership & Ecosystem | ADUBA Email |
+| Project Support & Donations | ADUBA Email |
+
+### Support ADUBA
+
+If you believe in ADUBA's vision and would like to support the project's development, we welcome voluntary contributions and donations.
+
+Your support can help advance research, development, infrastructure, and ecosystem initiatives.
+
+For donation inquiries, please contact us by email to receive information about official support channels.
+
+**Transparency Notice:** Donations are voluntary contributions and do not represent investments, equity ownership, or guaranteed financial returns.
+
+### Get in Touch
+
+**Email:** founder@aduba.my.id
+
+---
+
+<div align="center">
+
+  **Let's build the future of ADUBA together.**
+
+  Independent Technology. Native Identity. Interoperable Future.
+
+</div>
+
 <div align="center">
 
   <img src="image_7254ea4a.jpg"
