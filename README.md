@@ -291,6 +291,8 @@ Your support can help advance research, development, infrastructure, and ecosyst
 
 For donation inquiries, please contact us by email to receive information about official support channels.
 
+Donasi : 0x5d75bBE229241E591192C92f7AFe8b9C21AB5157
+
 **Transparency Notice:** Donations are voluntary contributions and do not represent investments, equity ownership, or guaranteed financial returns.
 
 ### Get in Touch
