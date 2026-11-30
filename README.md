@@ -107,7 +107,7 @@ ACP's proposed consensus architecture includes:
 - Resilience against malicious or faulty validators.
 - Reliable block production and validation.
 
-**Development Status:** ACP is an original ADUBA protocol design based on a Tendermint-style BFT consensus model. Its design is based on the Tendermint Byzantine Fault Tolerant (BFT) consensus mechanism, with the goal of developing ADUBA's own consensus protocol specification and implementation.
+**Development Status:** ACP is an original ADUBA protocol. ts design is based on the Tendermint Byzantine Fault Tolerant (BFT) consensus mechanism, with the goal of developing ADUBA's own consensus protocol specification and implementation.
 
 ---
 
