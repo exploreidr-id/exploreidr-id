@@ -79,20 +79,34 @@ Unlike Ethereum's hexadecimal address representation (0x) and Solana's Base58 en
 
 ## ADUBA Consensus Protocol (ACP)
 
-ADUBA Consensus Protocol (ACP) is the proposed native consensus protocol for ADUBA Chain.
+**ADUBA Consensus Protocol (ACP)** is ADUBA Chain's proposed native consensus protocol, designed around a Tendermint-style Byzantine Fault Tolerant (BFT) consensus mechanism.
 
-Its design research focuses on:
+ACP aims to provide deterministic block finality, validator coordination, and Byzantine fault tolerance through a structured multi-round consensus process.
 
-- Block proposal and validation.
-- Prevote and precommit processes.
-- Validator coordination.
-- Byzantine Fault Tolerance (BFT).
-- Round changes and timeout handling.
-- Quorum and transaction finality.
-- Network safety and liveness.
+### Core Consensus Mechanism
 
-ACP remains a proposed architecture and has not yet been formally implemented or verified.
+ACP's proposed consensus architecture includes:
 
+- **Block Proposal:** Validators propose blocks for network validation.
+- **Prevote:** Validators communicate their initial voting decisions.
+- **Precommit:** Validators submit precommit votes toward block finalization.
+- **Locking Mechanism:** Maintains consensus safety when validators move between rounds.
+- **Valid Round:** Preserves previously established valid block information across consensus rounds.
+- **Round Change:** Enables the network to progress when consensus cannot be reached within a round.
+- **Timeout Mechanism:** Handles delayed proposals and voting processes.
+- **Quorum Certificate (QC):** Represents evidence of sufficient validator agreement.
+- **Deterministic Finality:** Ensures committed blocks cannot be reverted under the protocol's stated safety assumptions.
+
+### ACP Design Objectives
+
+- Byzantine Fault Tolerance.
+- Deterministic transaction finality.
+- Validator coordination and accountability.
+- Consensus safety and liveness.
+- Resilience against malicious or faulty validators.
+- Reliable block production and validation.
+
+**Development Status:** ACP is an original ADUBA protocol design based on a Tendermint-style BFT consensus model. Its detailed specifications, implementation, simulation, and formal security verification remain under development.
 ---
 
 ## ADUBA Virtual Machine (AVM)
