@@ -29,17 +29,19 @@ technology foundation.
 
 ### Core Technology Architecture
 
-| Component | Proposed Technology | Description |
+| Category | Name / Status | Description |
 |---|---|---|
-| Blockchain | ADUBA Chain | Independent Layer-1 blockchain |
-| Native Asset | ADU | Native network asset |
-| Address Encoding | Base32 | Native address representation |
-| Virtual Machine | AVM | ADUBA Virtual Machine |
-| Asset Standards | ADF | ADUBA Digital Framework |
-| Wallet | ADUBA Native Wallet | Native wallet ecosystem |
-| Consensus | Under Research | Consensus mechanism evaluation |
-| Governance | ADUBA Governance | Native network governance |
-| Interoperability | Under Research | Cross-chain communication architecture |
+| **Blockchain** | ADUBA Chain | Independent Layer-1 blockchain |
+| **Token Name** | ADUBA | Native asset ecosystem identity |
+| **Native Asset** | ADU | Native network asset |
+| **Address Encoding** | Base32 | Proposed native address representation |
+| **Virtual Machine** | AVM | ADUBA Virtual Machine |
+| **Asset Standards** | ADF | ADUBA Digital Asset Framework |
+| **Wallet** | ADUBA Native Wallet | Native wallet ecosystem |
+| **Consensus** | Under Research | Consensus mechanism evaluation |
+| **Governance** | ADUBA Governance | Native network governance |
+| **Interoperability** | Under Research | Cross-chain communication architecture |
+
 
 ### ADUBA Native Address Specification
 
