@@ -36,7 +36,7 @@ technology foundation.
 | **Native Asset** | ADU | Native network asset |
 | **Address Encoding** | Base32 | Proposed native address representation |
 | **Virtual Machine** | AVM | ADUBA Virtual Machine |
-| **Asset Standards** | ADF | ADUBA Digital Asset Framework |
+| **Asset Standards** | ADF | ADUBA Digital Framework |
 | **Wallet** | ADUBA Native Wallet | Native wallet ecosystem |
 | **Consensus** | Under Research | Consensus mechanism evaluation |
 | **Governance** | ADUBA Governance | Native network governance |
