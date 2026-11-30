@@ -133,7 +133,7 @@ These standards are proposed and remain subject to detailed specification, imple
 
 <div align="center">
 
-  <img src="image_41894fb6.jpg"
+  <img src="image_182f2d0f.jpg"
        width="180"
        alt="ADU Native Asset Logo">
 
