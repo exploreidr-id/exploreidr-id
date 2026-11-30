@@ -278,10 +278,10 @@ For inquiries and communication regarding ADUBA, feel free to reach out:
 
 | Purpose | Contact |
 |---|---|
-| General Inquiries | ADUBA Email |
-| Technical Collaboration | ADUBA Email |
-| Partnership & Ecosystem | ADUBA Email |
-| Project Support & Donations | ADUBA Email |
+| General Inquiries | founder@aduba.com |
+| Technical Collaboration | founder@aduba.com |
+| Partnership & Ecosystem | founder@aduba.com |
+| Project Support & Donations | founder@aduba.com |
 
 ### Support ADUBA
 
