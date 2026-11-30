@@ -10,17 +10,13 @@
 
 ### Founder & Project Lead at ADUBA Chain
 
-I'm building ADUBA Chain, an independent Layer-1 blockchain focused on developing its own native technology architecture, digital asset infrastructure, and interoperable Web3 ecosystem.
+I'm building ADUBA Chain, an independent Layer-1 blockchain initiative focused on developing its own native technology architecture, digital asset infrastructure, and interoperable Web3 ecosystem.
 
-My role focuses on project vision, ecosystem strategy, technical direction, and building the team behind ADUBA.
+My responsibilities focus on project vision, ecosystem strategy, technical direction, documentation, and building the team behind ADUBA.
 
 ---
 
-## ADUBA Native Technology Identity
-
-ADUBA is being designed as an independent Layer-1 blockchain with its own native identity, protocol architecture, execution environment, and digital asset standards.
-
-Our objective is to develop an independent blockchain infrastructure with a secure, scalable, developer-oriented, and interoperable foundation.
+# ADUBA CHAIN
 
 <div align="center">
 
@@ -29,125 +25,168 @@ Our objective is to develop an independent blockchain infrastructure with a secu
        alt="ADUBA Chain Logo">
 
   <h2>ADUBA CHAIN</h2>
-  <p><strong>Independent Layer-1 Blockchain</strong></p>
+
+  <p><strong>Independent Layer-1 Blockchain Initiative</strong></p>
+
+  <p>
+    Independent Technology. Native Identity. Interoperable Future.
+  </p>
+
+  <a href="https://aduba.io">Official Website</a>
 
 </div>
 
-### Core Technology Architecture
+## About ADUBA
 
-| Category | Name / Status | Description |
-|---|---|---|
-| **Blockchain** | ADUBA Chain | Independent Layer-1 Blockchain |
-| **Token Name** | ADUBA | Native Asset Ecosystem Identity |
-| **Native Asset** | ADU | Native Network Asset |
-| **Address Encoding** | Base32 | Proposed Native Address Representation |
-| **Virtual Machine** | AVM | ADUBA Virtual Machine |
-| **Asset Standards** | ADF | ADUBA Digital Asset Framework |
-| **Wallet** | ADUBA Native Wallet | Native Wallet Ecosystem |
-| **Consensus** | Under Research | ADUBA Consensus Protocol (ACP) |
-| **Governance** | ADUBA Governance | Native Network Governance |
-| **Interoperability** | Under Research | Cross-Chain Communication Architecture |
+ADUBA is an early-stage blockchain initiative focused on researching, designing, and developing an independent Layer-1 blockchain ecosystem.
+
+The project aims to establish its own native blockchain identity, consensus protocol, execution environment, digital asset standards, and network infrastructure.
+
+ADUBA's long-term objective is to build an independent foundation for decentralized applications, digital assets, and interoperable Web3 services.
+
+The project follows a security-first and research-driven development approach.
 
 ---
 
-## ADUBA Native Address Specification
+## ADUBA Native Technology Architecture
 
-ADUBA proposes a native wallet address format based on Base32 encoding.
+ADUBA is exploring an architecture built around independently specified native components.
 
-Unlike Ethereum's hexadecimal address representation (0x) and Solana's Base58 encoding, ADUBA aims to establish its own native address identity.
+| Category | Component | Development Status |
+|---|---|---|
+| Blockchain | ADUBA Chain | Early-stage development |
+| Native Asset | ADU | Economic design under specification |
+| Native Address | ADUBA Native Address | Proposed design |
+| Address Encoding | Base32 | Under research |
+| Consensus | ADUBA Consensus Protocol (ACP) | Research and specification |
+| Virtual Machine | ADUBA Virtual Machine (AVM) | Proposed architecture |
+| Asset Standards | ADUBA Digital Asset Framework (ADF) | Standards under development |
+| Native Wallet | ADUBA Native Wallet | Planned |
+| Governance | ADUBA Governance | Under research |
+| Interoperability | Cross-chain Architecture | Under research |
 
-**Proposed Address Characteristics:**
+The components listed above represent different stages of research, specification, and development.
 
-- Encoding: Base32
-- Character Set: A–Z and 2–7
-- Letter Case: Uppercase
-- Padding: Not displayed
-- Checksum: Custom checksum mechanism under research
-- Network Identification: Mainnet and Testnet differentiation
-- Address Derivation: Based on the selected public-key cryptographic scheme
+Their inclusion does not imply that every component has been implemented, integrated, or validated in a production environment.
 
-**Illustrative Address Format:**
+---
 
-    AAAQEAYE AUDAOCAJ
-    BIFQYDIO B4IBCEQT
-    CQKRMFYY DENBWHA5
-    DYPQ
+## ADUBA Native Address
 
-*Note: This is an illustrative representation, not a valid or active ADUBA wallet address. The final specification remains under research.*
+ADUBA proposes an independent native address identity for accounts operating on ADUBA Chain.
+
+The native address is intended to serve as the primary account identity within the network.
+
+EVM-compatible and other ecosystem-compatible addresses may be explored as secondary compatibility identities linked to native accounts. They are not intended to replace ADUBA's native address.
+
+### Proposed Design Direction
+
+| Parameter | Status |
+|---|---|
+| Address Identity | ADUBA Native Address |
+| Encoding Direction | Base32 under research |
+| Character Set | Not finalized |
+| Checksum | Under specification |
+| Network Identification | Under specification |
+| Address Derivation | Under research |
+| Cryptographic Scheme | Not finalized |
+| Compatibility Mapping | Under research |
+
+The final address specification, cryptographic scheme, derivation mechanism, checksum, and compatibility mapping remain subject to research, implementation, and testing.
+
+No proposed address format should be considered a valid or active ADUBA address until formally specified and implemented.
 
 ---
 
 ## ADUBA Consensus Protocol (ACP)
 
-**ADUBA Consensus Protocol (ACP)** is ADUBA Chain's proposed native consensus protocol, Its design is based on the Tendermint Byzantine Fault Tolerant (BFT) consensus mechanism, with the goal of developing ADUBA's own consensus protocol
-specification and implementation.
+**ADUBA Consensus Protocol (ACP)** is an independently designed consensus protocol developed specifically for ADUBA Chain.
 
-ACP aims to provide deterministic block finality, validator coordination, and Byzantine fault tolerance through a structured multi-round consensus process.
+Its initial design is based on the Tendermint Byzantine Fault Tolerant (BFT) consensus mechanism, with the objective of developing ADUBA's own consensus protocol specification and implementation.
 
-### Core Consensus Mechanism
+### Proposed Consensus Mechanisms
 
-ACP's proposed consensus architecture includes:
+ACP's initial design explores the following mechanisms:
 
 - **Block Proposal:** Validators propose blocks for network validation.
 - **Prevote:** Validators communicate their initial voting decisions.
-- **Precommit:** Validators submit precommit votes toward block finalization.
-- **Locking Mechanism:** Maintains consensus safety when validators move between rounds.
-- **Valid Round:** Preserves previously established valid block information across consensus rounds.
-- **Round Change:** Enables the network to progress when consensus cannot be reached within a round.
+- **Precommit:** Validators submit votes toward block finalization.
+- **Locking Mechanism:** Maintains consensus safety across rounds.
+- **Valid Round:** Preserves previously established valid block information.
+- **Round Change:** Allows consensus to progress when a round cannot be completed.
 - **Timeout Mechanism:** Handles delayed proposals and voting processes.
 - **Quorum Certificate (QC):** Represents evidence of sufficient validator agreement.
-- **Deterministic Finality:** Ensures committed blocks cannot be reverted under the protocol's stated safety assumptions.
+- **Deterministic Finality:** Aims to ensure committed blocks cannot be reverted under the protocol's safety assumptions.
 
-### ACP Design Objectives
+### ACP Development Objectives
 
 - Byzantine Fault Tolerance.
 - Deterministic transaction finality.
 - Validator coordination and accountability.
 - Consensus safety and liveness.
-- Resilience against malicious or faulty validators.
+- Resilience against faulty or malicious validators.
 - Reliable block production and validation.
 
 ### Development Status
 
-ACP (ADUBA Consensus Protocol) is an independently designed consensus protocol developed specifically for ADUBA Chain.
+ACP remains under research and development.
 
-Its initial design is based on the Tendermint Byzantine Fault Tolerant (BFT) consensus mechanism, with the objective of developing ADUBA's own consensus protocol specification and implementation.
+Its complete technical specification, independent implementation, security analysis, adversarial testing, and formal verification have not yet been completed.
 
-ACP is currently under research and development. Its technical specification, implementation, security analysis, and formal verification remain ongoing.
+The proposed mechanisms must be validated before any production deployment.
 
 ---
 
 ## ADUBA Virtual Machine (AVM)
 
-AVM is proposed as the native smart contract execution environment for ADUBA Chain.
+ADUBA Virtual Machine (AVM) is the proposed native execution environment for smart contracts and programmable applications on ADUBA Chain.
 
-Its design will explore:
+Its architecture is intended to explore:
 
 - Smart contract execution.
 - Deterministic transaction processing.
 - Gas and resource management.
 - Contract state management.
-- Execution sandbox and security.
+- Execution sandbox and isolation.
 - Developer tools and SDK integration.
+- Native account and asset integration.
+
+The AVM architecture remains under research and specification.
+
+Its execution model, instruction set, compatibility layer, and security requirements have not yet been finalized.
 
 ---
 
 ## ADF — ADUBA Digital Asset Framework
 
-ADF is the proposed digital asset standards framework for ADUBA Chain.
+ADF (ADUBA Digital Asset Framework) is a proposed standards framework for digital assets on ADUBA Chain.
 
-It aims to establish consistent rules for digital asset creation, management, ownership, transfers, authorization, and interoperability.
+ADF is not a token or a separate blockchain. It is intended to define consistent rules and interfaces for creating, managing, transferring, and interacting with digital assets.
 
-The initial framework consists of four standards:
+### Proposed ADF Standards
 
 | Standard | Name | Purpose |
 |---|---|---|
 | **ADF-1** | ADUBA Token Creator Standard | Framework for creating and initially configuring digital tokens. |
-| **ADF-20** | ADUBA Digital Fungible Standard | Standard interface and behavior for fungible digital assets. |
-| **ADF-721** | ADUBA Non-Fungible Token Standard | Standard for unique digital assets, ownership, transfers, and metadata. |
-| **ADF-1155** | ADUBA Multi-Token Standard | Standard for managing multiple fungible and non-fungible assets, including batch operations. |
+| **ADF-20** | ADUBA Digital Fungible Standard | Proposed interface and behavior for fungible digital assets. |
+| **ADF-721** | ADUBA Non-Fungible Token Standard | Proposed standard for unique digital assets, ownership, transfers, and metadata. |
+| **ADF-1155** | ADUBA Multi-Token Standard | Proposed framework for managing multiple fungible and non-fungible assets, including batch operations. |
 
-These standards are proposed and remain subject to detailed specification, implementation, testing, and review. They are not yet claimed as fully implemented or formally ratified.
+### ADF Development Direction
+
+The framework aims to support:
+
+- Consistent asset interfaces.
+- Token creation and management.
+- Ownership and transfer operations.
+- Authorization mechanisms.
+- Wallet and application compatibility.
+- Native network integration.
+- Future interoperability.
+
+These standards remain subject to detailed specification, implementation, testing, and technical review.
+
+They should not be interpreted as fully implemented or formally ratified standards.
 
 ---
 
@@ -160,13 +199,14 @@ These standards are proposed and remain subject to detailed specification, imple
        alt="ADU Native Asset Logo">
 
   <h2>ADU</h2>
+
   <p><strong>ADUBA Native Network Asset</strong></p>
 
 </div>
 
-ADU is intended to serve as the native asset of ADUBA Chain.
+ADU is intended to serve as the native network asset of ADUBA Chain.
 
-Its intended ecosystem roles include:
+Its proposed ecosystem roles include:
 
 - Network transaction fees.
 - Validator and network incentives.
@@ -174,9 +214,9 @@ Its intended ecosystem roles include:
 - Ecosystem utility.
 - Network-level economic coordination.
 
-**Current Design Direction:**
+### Current Economic Design
 
-| Parameter | Status |
+| Parameter | Current Design |
 |---|---|
 | Asset Name | ADU |
 | Asset Type | Native Network Asset |
@@ -186,7 +226,11 @@ Its intended ecosystem roles include:
 | Decimal Precision | 18 (Provisional) |
 | Issuance Policy | Under Specification |
 
-An unlimited maximum supply does not mean uncontrolled issuance. The issuance mechanism, validator rewards, governance controls, and supply-management rules remain subject to specification and review.
+An unlimited maximum supply does not mean uncontrolled issuance.
+
+The issuance mechanism, validator rewards, governance controls, and supply-management rules remain subject to further specification and review.
+
+The figures above represent the current draft economic design and are not a finalized or deployed tokenomics configuration.
 
 ---
 
@@ -203,13 +247,13 @@ Research areas include:
 - Treasury management.
 - Ecosystem development decisions.
 
-The governance model remains under development.
+The governance model, voting parameters, and implementation architecture remain under research.
 
 ---
 
 ## Interoperability
 
-ADUBA aims to establish secure communication and interoperability with external blockchain networks.
+ADUBA aims to develop secure communication and interoperability with external blockchain networks.
 
 Research areas include:
 
@@ -218,137 +262,160 @@ Research areas include:
 - External network compatibility.
 - Bridge security architecture.
 - Interoperable application infrastructure.
+- Native and external account compatibility.
 
 The interoperability architecture has not yet been finalized.
+
+Any future bridge or cross-chain deployment will require independent security assessment and testing.
 
 ---
 
 ## Development Principles
 
-ADUBA development prioritizes:
+ADUBA development follows these principles:
 
-1. Independent blockchain architecture.
-2. Security-first protocol engineering.
-3. Transparent and verifiable development.
-4. Native ecosystem compatibility.
-5. Interoperability and extensibility.
-6. Simulation, testing, and technical validation.
-7. Community and developer participation.
-
-### Current Development Status
-
-ADUBA is currently in its research, specification, and early development-planning stage.
-
-The technologies described in this profile represent proposed architecture and development directions. They should not be interpreted as completed implementations or production-ready capabilities.
-
-Each component will undergo technical research, architectural design, prototyping, simulation, testing, and security evaluation before production deployment.
+1. **Independent Architecture** — Developing a distinct native blockchain foundation.
+2. **Security First** — Prioritizing protocol security and risk assessment.
+3. **Technical Transparency** — Distinguishing implemented components from proposals and research.
+4. **Native Identity** — Establishing ADUBA's own account and network identity.
+5. **Interoperability** — Exploring secure communication with external ecosystems.
+6. **Verifiable Development** — Supporting technical claims with source code, documentation, and testing evidence.
+7. **Collaborative Engineering** — Building the project through qualified contributors and technical collaboration.
 
 ---
 
-## 🌐 Planned Ecosystem Applications
+## Current Development Status
 
-ADUBA aims to develop an integrated blockchain ecosystem.
+ADUBA is an early-stage blockchain initiative progressing through research, architecture specification, technical assessment, and initial development activities.
 
-Planned ecosystem components include:
+The project maintains a distinction between:
 
-- ADUBA Native Wallet
-- ADUBA Block Explorer
-- ADUBA Token Creator
-- ADUBA Bridge
-- ADUBA Swap
-- ADUBA DEX
-- ADUBA Launchpad
+- Proposed architecture.
+- Technical research.
+- Written specifications.
+- Experimental implementations.
+- Tested components.
+- Production-ready infrastructure.
 
-These components are part of the long-term ecosystem roadmap and will be developed progressively.
+The presence of a repository or technical prototype does not establish that the complete ADUBA blockchain protocol has been implemented or is production-ready.
 
-**Official Website:** Coming Soon  
-**Planned Domain:** aduba.id
+Each major component must undergo appropriate technical review, implementation, testing, and security evaluation before production deployment.
 
 ---
 
-## 🤝 Collaboration
+## Planned Ecosystem Applications
 
-ADUBA welcomes technical contributors, researchers, and potential collaborators interested in:
+ADUBA's long-term ecosystem roadmap includes:
 
-- Blockchain protocol engineering.
-- Distributed systems.
-- Cryptography and security.
-- Smart contract development.
-- Virtual machine architecture.
-- Cross-chain interoperability.
-- Developer tools and ecosystem development.
+| Component | Purpose | Status |
+|---|---|---|
+| ADUBA Native Wallet | Native account and asset management | Planned |
+| ADUBA Block Explorer | Network and transaction visibility | Planned |
+| ADUBA Token Creator | Digital asset creation | Planned |
+| ADUBA Bridge | Cross-chain asset and data transfers | Research |
+| ADUBA Swap | Digital asset exchange | Planned |
+| ADUBA DEX | Decentralized trading infrastructure | Planned |
+| ADUBA Launchpad | Ecosystem project launch infrastructure | Planned |
 
-We believe in building a strong technical foundation through collaboration, transparency, and continuous development.
-
----
-
-## 🛠️ ADUBA-CHAIN Repository
-
-For project architecture, technical documentation, development progress, and proposed standards, visit:
-
-**Repository:** https://github.com/exploreidr-id/ADUBA-CHAIN
+These applications are planned ecosystem components. Their inclusion does not indicate that they are currently operational.
 
 ---
 
+## Team & Collaboration
+
+ADUBA is seeking potential co-founders, technical contributors, researchers, and strategic collaborators interested in developing an independent blockchain ecosystem.
+
+Areas of collaboration include:
+
+- Blockchain architecture and engineering.
+- Consensus and distributed systems.
+- Cryptography and security engineering.
+- Smart contract and virtual machine development.
+- Interoperability and cross-chain infrastructure.
+- Developer tools and SDK development.
+- Business development.
+- Fundraising and strategic partnerships.
+
+ADUBA values technical capability, transparency, accountability, and long-term collaboration.
+
+Potential roles and partnerships remain subject to discussion and mutual agreement.
+
 ---
 
-## 📩 Contact & Support ADUBA
+## Funding & Strategic Partnerships
 
-ADUBA welcomes collaboration, technical contributions, ecosystem partnerships, and community support.
+ADUBA welcomes preliminary discussions with:
 
-For inquiries and communication regarding ADUBA, feel free to reach out:
+- Early-stage investors.
+- Blockchain-focused venture capital firms.
+- Ecosystem grant programs.
+- Web3 accelerators.
+- Strategic technology partners.
+- Infrastructure providers.
+- Developer and research communities.
 
-| Purpose | Contact |
+Funding requirements, investment structures, and partnership terms remain subject to evaluation and formal discussion.
+
+No investment return or funding commitment is guaranteed.
+
+---
+
+## Related Repositories
+
+| Repository | Purpose |
 |---|---|
-| General Inquiries | founder@aduba.my.id |
-| Technical Collaboration | founder@aduba.my.id |
-| Partnership & Ecosystem | founder@aduba.my.id |
-| Project Support & Donations | founder@aduba.my.id |
+| [ADUBA-CHAIN](https://github.com/exploreidr-id/ADUBA-CHAIN) | Blockchain architecture, core development, and technical documentation |
+| [ADUBA-NODE](https://github.com/exploreidr-id/ADUBA-NODE) | Experimental node implementation |
+| [ADUBA-WEB](https://github.com/exploreidr-id/ADUBA-WEB) | Web infrastructure and frontend development |
+| [ADUBA-Preview](https://github.com/exploreidr-id/ADUBA-Preview) | Founder and investor preview website |
 
-### Support ADUBA
+Each repository has its own development scope and status. Experimental node work should not be interpreted as proof that the complete ADUBA Chain protocol is production-ready.
 
-If you believe in ADUBA's vision and would like to support the project's development, we welcome voluntary contributions and donations.
+---
 
-Your support can help advance research, development, infrastructure, and ecosystem initiatives.
+## Contact & Support
 
-For donation inquiries, please contact us by email to receive information about official support channels.
+ADUBA welcomes inquiries regarding:
 
-Donation: 0x5d75bBE229241E591192C92f7AFe8b9C21AB5157
+- General project information.
+- Technical collaboration.
+- Co-founder opportunities.
+- Ecosystem partnerships.
+- Funding and grant opportunities.
 
-**Transparency Notice:** Donations are voluntary contributions and do not represent investments, equity ownership, or guaranteed financial returns.
+**Contact Email:** founder@aduba.my.id
 
-### Get in Touch
+For official project information:
 
-**Email:** founder@aduba.my.id
+- **Website:** [aduba.io](https://aduba.io)
+- **GitHub Organization:** [exploreidr-id](https://github.com/exploreidr-id)
+
+For support or donation inquiries, please contact the project through its official communication channel.
+
+Any future contribution channel will be communicated with clear information about its purpose and handling.
 
 ---
 
 <div align="center">
 
-  **Let's build the future of ADUBA together.**
+  <strong>Let's build the future of ADUBA together.</strong>
 
-  Independent Technology. Native Identity. Interoperable Future.
-
-</div>
-
-<div align="center">
+  <p>Independent Technology. Native Identity. Interoperable Future.</p>
 
   <img src="image_7254ea4a.jpg"
-       width="180"
+       width="160"
        alt="ADUBA Chain Logo">
 
   <h2>ADUBA CHAIN</h2>
 
   <p>
-    <strong>An Interoperable Layer-1 Blockchain Ecosystem</strong>
+    <strong>An Independent Layer-1 Blockchain Initiative</strong>
   </p>
 
-  <p><em>Independent Technology. Native Identity. Interoperable Future.</em></p>
+  <em>Building an independent blockchain ecosystem through research, engineering, and collaboration.</em>
 
 </div>
 
 ---
-
-*Building an independent blockchain ecosystem through research, engineering, and collaboration.*
 
 **ADUBA Chain — Independent Technology. Native Identity. Interoperable Future.**
