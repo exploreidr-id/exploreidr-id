@@ -17,21 +17,6 @@ My role focuses on project vision, ecosystem strategy, technical direction, and 
 
 ---
 
-## 🪙 ADUBA Ecosystem
-
-### ADU — Native Token
-
-
-<div align="center">
-
-  <img src="image_d99d28b6.jpg"
-       width="180"
-       alt="ADUBA Chain Repository Logo">
-
-</div>
-
-ADU is the native token of ADUBA Chain and serves as the primary digital asset of the network.
-
 ## ADUBA Native Technology Identity
 
 ADUBA is being designed as an independent Layer-1 blockchain initiative 
@@ -150,99 +135,111 @@ These components are part of the long-term ecosystem roadmap and will be develop
 
 ## 🛠️ Current Development
 
-Current development priorities include:
+# ADUBA-CHAIN
 
-- ADUBA Layer-1 core infrastructure
-- Testnet development and validation
-- AVM compatibility
-- Developer infrastructure
-- Ecosystem planning and development
+An independent Layer-1 blockchain project focused on building an interoperable and developer-friendly digital asset ecosystem.
 
-Features and integrations are being developed and validated progressively.
+<div align="center">
 
----
+  <img src="image_7254ea4a.jpg"
+       width="180"
+       alt="ADUBA Chain Repository Logo">
 
-## 🌐 Network Development Status
+  <h1>ADUBA CHAIN</h1>
 
-ADUBA Chain is progressing through its Layer-1 development and network validation phases.
+  <p>
+    <strong>An Interoperable Layer-1 Blockchain Ecosystem</strong>
+  </p>
 
-Current development status:
+</div>
 
-- Layer-1 Core: Under Development
-- Testnet: Active Testing and Validation
-- AVM Compatibility: Under Development and Validation
-- Mainnet: Planned
+## About ADUBA
 
-ADUBA follows a progressive development approach, prioritizing network stability, security, and interoperability before mainnet deployment.
+ADUBA is a blockchain initiative working toward an independent Layer-1 network, its own native account identity, execution environment, consensus protocol, and asset standards.
 
-Network capabilities and development milestones will be updated as validation progresses.
+The project is currently in its research, specification, and early development-planning stage. Architecture and technical components described in this repository may be proposed or under development; they should not be interpreted as production-ready or formally verified.
 
----
+## Project Status
 
-## 🛡️ Engineering Philosophy & Core Principles
+| Component | Current status |
+|---|---|
+| ADUBA Chain | Independent Layer-1 architecture under research and specification |
+| ADUBA Consensus Protocol (ACP) | Proposed consensus design; not yet implemented or formally verified |
+| ADUBA Virtual Machine (AVM) | Planned execution environment; specifications remain in development |
+| ADUBA State Engine | Conceptual component; implementation and design remain to be defined |
+| ADUBA Native Address | Primary account identity direction; encoding and cryptographic details remain under specification |
+| ADU | Native asset design; issuance and tokenomics parameters remain under specification |
+| ADF Standards | Four proposed asset standards described below |
+| ADUBASCAN | Planned blockchain explorer |
+| ADUBA Wallet | Planned wallet |
 
-Our development philosophy is built around three fundamental principles:
+## ADUBA Native Asset — ADU
 
-### 1. Stability
-Building reliable, consistent, and resilient blockchain infrastructure and applications that users and developers can depend on.
+<div align="center">
 
-### 2. Flexibility
-Creating flexible, modular, and adaptable technologies that empower developers to build applications and enable users to interact with the ecosystem seamlessly.
+  <img src="image_d99d28b6.jpg"
+       width="180"
+       alt="ADUBA Chain Repository Logo">
 
-### 3. Security & Trust
-Prioritizing security throughout the development lifecycle to protect users, developers, and the ecosystem while establishing long-term trust through responsible engineering.
+</div>
+ADU is intended to be the native asset of ADUBA Chain. It is distinct from tokens and other digital assets that may be created using the ADF standards.
 
-Our mission is to build a blockchain ecosystem where stability, flexibility, and security work together to create a reliable environment for users and developers.
+Current design direction:
 
-**Built for Stability. Designed for Flexibility. Engineered for Security.**
+| Parameter | Status |
+|---|---|
+| Asset name | ADU |
+| Role | Native asset of ADUBA Chain |
+| Draft genesis supply | 300,000,000 ADU |
+| Maximum supply | Unlimited (current design direction) |
+| Circulating supply | Not yet determined |
+| Decimal precision | 18 (provisional) |
+| Issuance and inflation policy | Under specification |
 
----
+An unlimited maximum supply does not mean uncontrolled issuance. The issuance mechanism, validator rewards, governance controls, and any other supply-management rules must be specified and reviewed before deployment. The figures and parameters above are subject to revision.
 
-## 🔐 ADUBA Security-First Engineering Policy
+## ADF — ADUBA Digital Asset Framework
 
-Security is a fundamental engineering responsibility across the entire ADUBA ecosystem.
+ADF is ADUBA's proposed framework for creating and standardizing digital assets on ADUBA Chain. ADF is a standards framework, not a token or a separate blockchain.
 
-Our security-first approach covers:
+The initial scope is limited to four standards:
 
-- Consensus and network infrastructure.
-- Validators and key management.
-- AVM and smart contracts.
-- ADF-20 token implementations.
-- Cross-chain bridges and interoperability.
-- Wallet infrastructure and asset management.
-- Network operations and governance.
+| Standard | Name | Purpose |
+|---|---|---|
+| **ADF-1** | ADUBA Token Creator Standard | Defines the framework for creating and initially configuring digital tokens through ADUBA Token Creator. |
+| **ADF-20** | ADUBA Digital Fungible Standard | Defines the common interface and behavior for fungible assets, including balances, transfers, and authorization. |
+| **ADF-721** | ADUBA Non-Fungible Token Standard | Defines unique digital assets, ownership, transfers, and metadata. |
+| **ADF-1155** | ADUBA Multi-Token Standard | Defines a multi-token interface for managing fungible and non-fungible assets, including batch operations. |
 
-Critical components handling real-value assets should undergo appropriate testing, security assessments, and independent reviews before production deployment.
+These standards are proposed and remain subject to detailed specification, implementation, testing, and review. Their inclusion here does not imply that they are finalized, ratified, or fully implemented.
 
-Our objective is to establish a secure, resilient, and trustworthy blockchain ecosystem through continuous security improvements.
----
+## Architecture Principles
 
-## 🤝 Building the Team
+ADUBA's design direction emphasizes:
 
-ADUBA is exploring collaboration with experienced people in:
+- **Independent Layer-1:** developing ADUBA as its own blockchain network.
+- **Native account identity:** ADUBA Native Address is intended to be the primary account identity. External compatibility addresses, if supported, are secondary identities linked to native accounts.
+- **Interoperability:** researching secure communication and asset-transfer capabilities across blockchain networks.
+- **Developer accessibility:** designing clear interfaces and standards for applications and digital assets.
+- **Security and transparency:** prioritizing protocol review, testing, and clear disclosure of implementation status.
 
-- Blockchain engineering
-- Business development
-- Strategic partnerships
-- Ecosystem development
-- Web3 infrastructure
+Technical choices, compatibility targets, and protocol parameters will be documented as specifications mature. Proposed designs must not be treated as completed capabilities.
 
-We welcome meaningful discussions with developers, builders, and potential strategic partners.
+## Development Priorities
 
----
+1. Define and review the core Layer-1 architecture.
+2. Specify the consensus protocol, execution environment, and state-transition rules.
+3. Define the ADUBA Native Address and account model.
+4. Develop and test the ADF standards and token-creation workflow.
+5. Establish reproducible development, testing, and security-review processes.
+6. Prepare public network infrastructure, wallet, and explorer when the core is ready.
 
-## 📩 Contact
+## Collaboration
 
-For business inquiries, partnerships, and collaboration:
+ADUBA is seeking contributors and technical collaborators interested in blockchain protocol engineering, distributed systems, cryptography, security, developer tooling, and ecosystem development.
 
-**Email:** founder@aduba.my.id
+Contributions and technical feedback are welcome. Please distinguish implemented work from proposals and planned features when discussing the project.
 
----
-# 🔗 Links
+## Disclaimer
 
-- GitHub: https://github.com
-- ADUBA-NODE: https://github.com/ADUBA-NODE *(Current testnet prototype; Cosmos SDK core migration in progress)*
-  
----
-
-**Building ADUBA Chain — An interoperable Layer-1 ecosystem.**
+ADUBA is an early-stage project. This repository may contain concepts, draft specifications, prototypes, and development plans. No component should be considered production-ready unless explicitly documented and supported by verifiable implementation and testing evidence. Token parameters and technical designs may change as research and development progress.
