@@ -56,7 +56,7 @@ ADUBA is exploring an architecture built around independently specified native c
 |---|---|---|
 | Blockchain | ADUBA Chain | Early-stage development |
 | Native Asset Name | ADUBA | Not yet issued (Specification phase) |
-| Native Asset | ADU | Economic design under specification |
+| Native Asset Coin | ADU | Economic design under specification |
 | Native Address | ADUBA Native Address | Proposed design |
 | Address Encoding | Base32 | Under research |
 | Consensus | ADUBA Consensus Protocol (ACP) | Research and specification |
