@@ -222,7 +222,7 @@ Its proposed ecosystem roles include:
 | Asset Name | ADUBA
 | Asset Symbol / Ticker | ADU
 | Asset Type | Native Layer-1 Coin
-| Draft Genesis Supply | 300,000,000 ADU |
+| Draft Genesis Supply | 400,000,000 ADU |
 | Maximum Supply | Unlimited |
 | Circulating Supply | Not Yet Determined |
 | Decimal Precision | 18 (Provisional) |
