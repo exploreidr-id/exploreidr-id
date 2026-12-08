@@ -195,7 +195,7 @@ They should not be interpreted as fully implemented or formally ratified standar
 
 <div align="center">
 
-  <img src="image_4e81844f.jpg"
+  <img src="fix-the-pillars-in-the-logo-that-are-not-uniform.png"
        width="180"
        alt="ADU Native Asset Logo">
 
