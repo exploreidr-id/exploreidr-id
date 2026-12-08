@@ -195,7 +195,7 @@ They should not be interpreted as fully implemented or formally ratified standar
 
 <div align="center">
 
-  <img src="image_182f2d0f.jpg"
+  <img src="image_4e81844f.jpg"
        width="180"
        alt="ADU Native Asset Logo">
 
