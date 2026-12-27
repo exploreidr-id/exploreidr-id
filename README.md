@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="image_7254ea4a.jpg"
+  <img src="image_283c6d37.jpg"
        width="150"
        alt="ADUBA Logo">
 
