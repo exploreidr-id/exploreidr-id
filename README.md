@@ -1,18 +1,93 @@
-# Hi, I'm RAY 👋
-
 <div align="center">
 
-  <img src="image_283c6d37.jpg"
-       width="180"
-       alt="RAY Profile Image">
+  <img src="image_7254ea4a.jpg"
+       width="150"
+       alt="ADUBA Logo">
+
+  <h1>RAY — Founder & Project Lead at ADUBA</h1>
+
+  <h3>ADUBA — Verifiable Digital Infrastructure</h3>
+
+  <p>
+    <strong>Building Trust Through Verifiable Data and Evidence.</strong>
+  </p>
+
+  <p>
+    Beyond Recording Data. Toward Verifiable Evidence.
+  </p>
+
+  <a href="https://aduba.io">Official Website</a> •
+  <a href="https://github.com/exploreidr-id">GitHub Organization</a>
 
 </div>
 
-### Founder & Project Lead at ADUBA Chain
+---
 
-I'm building ADUBA Chain, an independent Layer-1 blockchain initiative focused on developing its own native technology architecture, digital asset infrastructure, and interoperable Web3 ecosystem.
+## About Me
 
-My responsibilities focus on project vision, ecosystem strategy, technical direction, documentation, and building the team behind ADUBA.
+I'm the Founder and Project Lead of ADUBA, an initiative researching and developing verifiable digital infrastructure for evidence, coordination, and interoperability across digital systems.
+
+My work focuses on:
+
+- Digital infrastructure architecture.
+- Verifiable data and digital evidence.
+- System design and technical documentation.
+- Distributed systems and protocol research.
+- AI-assisted verification infrastructure.
+- Data integrity and interoperability.
+- Project strategy and technology development.
+
+I focus on connecting technical architecture with practical infrastructure requirements, emphasizing verifiability, transparency, and system integrity.
+
+---
+
+# ADUBA — Verifiable Digital Infrastructure
+
+ADUBA is an initiative focused on developing infrastructure that enables digital information, processes, and evidence to become more trustworthy, verifiable, and interoperable.
+
+Rather than treating digital systems only as platforms for recording information, ADUBA explores how data can be verified, how authority can be established, how processes can be coordinated, and how results can be independently validated.
+
+### Core Direction
+
+- Verifiable Evidence
+- Native Coordination
+- Native Interoperability
+- Data Infrastructure
+- AI-Assisted Verification
+- Cryptographic Integrity
+
+---
+
+# Three Native Foundations
+
+ADUBA's architecture is organized around three foundational concepts.
+
+## 1. Native Evidence
+
+Native Evidence focuses on establishing a structured process for verifying digital evidence and its underlying trust requirements.
+
+The conceptual verification flow:
+
+```text
+Digital Evidence
+      |
+      v
+Identity Verification
+      |
+      v
+Authority Verification
+      |
+      v
+Integrity Verification
+      |
+      v
+Validity Check
+      |
+      v
+Evidence State Management
+      |
+      v
+Verifiable Result
 
 ---
 
