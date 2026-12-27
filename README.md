@@ -245,13 +245,11 @@ The blockchain direction remains under research and development. Its inclusion r
 
 ## About ADUBA
 
-ADUBA is an early-stage blockchain initiative focused on researching, designing, and developing an independent Layer-1 blockchain ecosystem.
+ADUBA is an early-stage digital infrastructure initiative focused on building verifiable systems for data, evidence, and digital trust.
 
-The project aims to establish its own native blockchain identity, consensus protocol, execution environment, digital asset standards, and network infrastructure.
+Its vision is to enable organizations and digital systems to establish trust through verifiable data, cryptographic integrity, and transparent processes.
 
-ADUBA's long-term objective is to build an independent foundation for decentralized applications, digital assets, and interoperable Web3 services.
-
-The project follows a security-first and research-driven development approach.
+ADUBA follows a research-driven, security-conscious approach, with its architecture and components progressing through research, design, and development.
 
 ---
 
