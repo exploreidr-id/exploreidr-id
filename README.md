@@ -87,7 +87,7 @@ Validity Check
 Evidence State Management
       |
       v
-Verifiable Result
+Verifiable Result```
 
 ---
 
