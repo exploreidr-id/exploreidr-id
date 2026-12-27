@@ -91,9 +91,122 @@ Verifiable Result
 
 ```
 
+Native Evidence explores infrastructure for identifying, verifying, and managing digital evidence in a structured and verifiable manner.
+
+Key research and development areas include:
+
+- Digital evidence identification.
+- Identity and authority verification.
+- Cryptographic integrity verification.
+- Evidence validity assessment.
+- Evidence state management.
+- Selective proof and data disclosure.
+- Verifiable verification results.
+
+The objective is to support trustworthy verification without unnecessarily exposing sensitive underlying business information.
+
+## 2. Native Coordination
+
+Native Coordination explores infrastructure for coordinating digital processes, participants, and verification activities across different systems.
+
+Key research and development areas include:
+
+- Process coordination.
+- Participant and authority relationships.
+- Verification workflow management.
+- State synchronization.
+- Cross-system coordination.
+- Traceable process execution.
+
+The objective is to make digital processes more consistent, transparent, and verifiable across organizational boundaries.
+
+## 3. Native Interoperability
+
+Native Interoperability focuses on enabling different digital systems and infrastructures to exchange information while preserving verification context and data integrity.
+
+Key research and development areas include:
+
+- Cross-system communication.
+- Data interoperability.
+- Verification result exchange.
+- Standardized interfaces.
+- Cryptographic proof portability.
+- Cross-network coordination.
+
+The objective is to support interoperability beyond simple data exchange, enabling information and verification results to remain meaningful across different systems.
+
 ---
 
-# ADUBA CHAIN
+# ADUBA Infrastructure Architecture
+
+ADUBA explores complementary infrastructure components designed to support its three foundational concepts: Native Evidence, Native Coordination, and Native Interoperability.
+
+## ADIS — ADUBA Data Infrastructure & Storage
+
+**Development Status:** Design and Development
+
+ADIS is an infrastructure initiative focused on the structured management of digital data and evidence.
+
+Its proposed architecture covers:
+
+- Data identification.
+- Metadata management.
+- Data storage.
+- Data retrieval.
+- Version management.
+- Data integrity verification.
+- Evidence lifecycle management.
+
+ADIS is intended to provide a structured foundation for managing data and evidence throughout their lifecycle.
+
+Its architecture and implementation remain under development.
+
+## AVI — AI Verification Infrastructure
+
+**Development Status:** Research and Architecture Development
+
+AVI explores the integration of artificial intelligence with structured verification infrastructure.
+
+Its direction includes:
+
+- AI-assisted document analysis.
+- Data extraction and classification.
+- Cross-document consistency checking.
+- Information validation support.
+- Anomaly and discrepancy identification.
+- Verification workflow assistance.
+- Evidence-backed verification results.
+
+AVI is intended to combine AI-assisted analysis with verifiable evidence and integrity mechanisms.
+
+AI-generated analysis is not automatically treated as verified truth. Verification results must be supported by appropriate evidence, validation rules, and integrity controls.
+
+## ADUBA Verification Network
+
+**Development Status:** Product Direction and Development Planning
+
+ADUBA Verification Network is the proposed initial commercial product direction.
+
+It is envisioned as a B2B verification infrastructure and middleware layer supporting:
+
+- Document verification.
+- Identity verification.
+- Data consistency checks.
+- Evidence integrity.
+- Verification workflows.
+- Verifiable results.
+
+The objective is to provide practical verification capabilities that organizations can integrate into their existing digital systems.
+
+---
+
+# Technical Architecture & Research
+
+ADUBA also explores the underlying technical infrastructure and protocol architecture required to support its broader vision.
+
+---
+
+## ADUBA CHAIN
 
 <div align="center">
 
@@ -112,6 +225,23 @@ Verifiable Result
   <a href="https://aduba.io">Official Website</a>
 
 </div>
+
+
+ADUBA Chain represents a proposed independent blockchain infrastructure direction within the broader ADUBA architecture.
+
+Research and development areas include:
+
+- Native network architecture.
+- Account and address identity.
+- Consensus mechanisms.
+- Transaction processing.
+- Digital asset infrastructure.
+- Network governance.
+- Interoperability.
+
+The blockchain direction remains under research and development. Its inclusion represents a technical direction, not a claim that a complete production network is currently operational.
+
+---
 
 ## About ADUBA
 
