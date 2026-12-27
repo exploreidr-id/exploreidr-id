@@ -16,7 +16,7 @@
     Beyond Recording Data. Toward Verifiable Evidence.
   </p>
 
-  <a href="https://aduba.io">Official Website</a> •
+  <a href="https://aduba.my.id">Official Website</a> •
   <a href="https://github.com/exploreidr-id">GitHub Organization</a>
 
 </div>
