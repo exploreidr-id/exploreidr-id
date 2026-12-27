@@ -594,7 +594,7 @@ ADUBA welcomes inquiries regarding:
 
 For official project information:
 
-- **Website:** [aduba.io](https://aduba.io)
+- **Website:** [aduba.io](https://aduba.my.id)
 - **GitHub Organization:** [exploreidr-id](https://github.com/exploreidr-id)
 
 For support or donation inquiries, please contact the project through its official communication channel.
