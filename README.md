@@ -616,10 +616,10 @@ Any future contribution channel will be communicated with clear information abou
   <h2>ADUBA CHAIN</h2>
 
   <p>
-    <strong>An Independent Layer-1 Blockchain Initiative</strong>
+    <strong>ADUBA — Verifiable Digital Infrastructure</strong>
   </p>
 
-  <em>Building an independent blockchain ecosystem through research, engineering, and collaboration.</em>
+  <em>Building Trust Through Verifiable Data and Evidence, engineering, and collaboration.</em>
 
 </div>
 
